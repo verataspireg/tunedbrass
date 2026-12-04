@@ -1,21 +1,6 @@
 #include <string>
 #include <vector>
 
-void shift_right() {
-    unsigned int n = 256u;
-    unsigned int shifted = n >> 3;
-    (void)shifted;
-}
-
-void divisor_count() {
-    int n = 36;
-    int count = 0;
-    for (int d = 1; d <= n; ++d) {
-        if (n % d == 0) count += 1;
-    }
-    (void)count;
-}
-
 void sum_pair() {
     int left = 3;
     int right = 9;
@@ -31,19 +16,17 @@ void balanced_sum() {
 }
 
 extern "C" int misty_grove();
-extern "C" void lucid_haven();
-extern "C" void clever_spruce();
-extern "C" void bright_grove();
-extern "C" void lucid_compass();
+extern "C" void amber_bridge();
+extern "C" void misty_vale();
+extern "C" void radiant_bridge();
+extern "C" void brisk_beacon();
 
 int main() {
-    shift_right();
-    divisor_count();
     sum_pair();
     balanced_sum();
-    lucid_haven();
-    clever_spruce();
-    bright_grove();
-    lucid_compass();
+    amber_bridge();
+    misty_vale();
+    radiant_bridge();
+    brisk_beacon();
     return misty_grove();
 }
